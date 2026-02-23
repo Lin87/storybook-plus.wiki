@@ -64,3 +64,61 @@ Nested tags:
   - If the tag contains content, it overrides centralized biography JSON.
 - `<generalInfo>` – optional; shown under "General Information" menu item
   - Use CDATA for HTML content.
+
+## Sections
+
+A section is used to group a collection of pages. The XML can contain multiple sections but must have at least one. Each section can include multiple pages.
+
+```xml
+<section title="">
+    ...
+</section>
+```
+
+If there is more than one section, the `title` attribute will default to "Section #", where # represents the section number. If there is only one section, the section header/title will not be displayed.
+
+## Page Types
+
+In Storybook+, pages are slides (the terms "page" and "slide" are interchangeable).
+
+Supported page types:
+
+- `image`
+- `image-audio`
+- `bundle`
+- `kaltura`
+- `brightcove`
+- `youtube`
+- `video` (local)
+- `html`
+- `quiz`
+
+### Common structure (non-quiz)
+
+Attributes:
+
+- `type` – page type
+- `src` – file name or video ID
+- `title` – slide title
+- `transition` – transition effect; correspond to [Animate.css](https://animate.style/) effects and are case-sensitive
+- `<note>` – optional notes (use `<note />` if none)
+
+```xml
+<page type="" src="" title="" transition="">
+  <note />
+</page>
+```
+
+### Page Type: `image`
+
+Use when there is one image to display.
+
+- Image file goes in **pages** folder.
+
+Example:
+
+```xml
+<page type="image" src="fileName" title="An Image Page" transition="">
+  <note />
+</page>
+```
