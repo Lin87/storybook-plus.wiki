@@ -3,7 +3,7 @@ Storybook+ requests a **centralized** author biography JSON by default. The file
 Exception:
 - If the `<author>` tag in `sbplus.xml` **contains text**, that inline content overrides the centralized biography.
 
-Example (partial):
+Example:
 
 ```json
 {
