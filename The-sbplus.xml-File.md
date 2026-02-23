@@ -1,0 +1,66 @@
+`sbplus.xml` is the XML file that contains or references presentation contents. It must be placed inside the **assets** folder.
+
+It includes:
+
+- Local configuration settings
+- Presentation setup
+- Sections and pages
+
+## Local Configuration Settings
+
+Immediately after the XML declaration, `<storybook>` is the outermost tag and defines settings as attributes.
+
+```xml
+<storybook accent="" pageImgFormat="jpg" splashImgFormat="jpg" mathjax="" downloadableFileName="">
+  ...
+</storybook>
+```
+
+Attributes:
+
+- `accent`
+  - Hex color for some UI elements to match theme/splash.
+  - If empty, defaults to `sbplus_default_accent` in `manifest.json`.
+- `pageImgFormat`
+  - File format for page/slide images.
+  - Defaults to `jpg` if empty.
+- `splashImgFormat`
+  - File format for the splash image.
+  - Defaults to `jpg` if empty.
+- `mathjax`
+  - Enables math equation rendering.
+  - Only value that turns it on is `on`. All other values treated as off.
+- `downloadableFileName`
+  - Holds the base filename for downloadable files.
+  - If not specified, it defaults to the presentation title with spaces/special characters removed.
+
+**Performance note:** Avoid enabling MathJax unless needed; it can significantly slow load time.
+
+## Setup
+
+The `<setup>` tag defines splash screen image, title, author, and other details. It may include an optional `splashImg` attribute for a centralized splash image path.
+
+**Note:** If a splash image exists locally in `assets` with the same name as `splashImg` value (or default name `splash`), the local version overrides the centralized one.
+
+```xml
+<setup splashImg="">
+  <title></title>
+  <subtitle></subtitle>
+  <length></length>
+  <author name="Jon Doe"></author>
+  <generalInfo>
+    <![CDATA[<p>General information about the presentation goes here...</p>]]>
+  </generalInfo>
+</setup>
+```
+
+Nested tags:
+
+- `<title>` – shown on splash screen and banner bar
+- `<subtitle>` – optional; shown only on splash
+- `<length>` – approximated duration; shown only on splash
+- `<author name="...">...</author>`
+  - `name` attribute stores author name used for file naming.
+  - If the tag contains content, it overrides centralized biography JSON.
+- `<generalInfo>` – optional; shown under "General Information" menu item
+  - Use CDATA for HTML content.
