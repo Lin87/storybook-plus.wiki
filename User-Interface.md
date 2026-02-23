@@ -1,5 +1,3 @@
-# User Interface
-
 ## Splash Screen
 
 ![Storybook+ splash screen](https://github.com/user-attachments/assets/29e6a68b-933c-4ec0-b790-42c54c5ed547)
