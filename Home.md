@@ -1,4 +1,5 @@
-# Storybook+ (v3.7.x)
+# Storybook+
+_v3.7.x_
 
 Storybook Plus (Storybook+) is an open-source web application that enhances multimedia presentations, providing a dynamic and interactive experience for both instructors and students.
 
