@@ -1,4 +1,4 @@
-Storybook+ requests a **centralized** author biography JSON by default. The file name of this JSON file should be all lowercase without spaces and special characters. For example, the author name is "Ethan Lin", and the JSON file should be named as `ethanlin.json`.
+Storybook+ requests a **centralized** author biography JSON by default.
 
 Exception:
 - If the `<author>` tag in `sbplus.xml` **contains text**, that inline content overrides the centralized biography.
@@ -16,3 +16,16 @@ Example:
 
 * `name` – author display name
 * `profile` – author info; HTML tags are supported
+
+## Author naming convention
+
+The `<author>` tag's `name` value is reformatted:
+
+- lowercased
+- spaces and special characters removed
+
+Example:
+
+- "Ethan Lin" → "ethanlin"
+
+Storybook+ uses this formatted value as the file name when requesting centralized author photo and biography.
