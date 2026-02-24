@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation & Centralized Assets](Installation-&-Centralized-Assets)
-* [User Interface](User-Interface)
 * [File Structure](File-Structure)
+* [User Interface](User-Interface)
 * [Manifest File (manifest.json)](Manifest-File-(manifest.json))
 * [Author Biography JSON File](Author-Biography-JSON-File)
 * [The sbplus.xml File](The-sbplus.xml-File)
