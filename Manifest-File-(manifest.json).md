@@ -1,6 +1,6 @@
 The manifest is a JSON file storing **global settings and configurations** for Storybook+ presentations that reference it.
 
-Example (partial):
+Example:
 
 ```json
 {
