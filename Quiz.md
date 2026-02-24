@@ -1,9 +1,9 @@
 A quiz is a Storybook+ page type supporting multiple quiz formats:
 
-- [Multiple choice (including true/false)](#)
-- [Multiple choice with multiple answers](#)
-- [Fill-in-the-blank](#)
-- [Short answer](#)
+- [Multiple choice (including true/false)](#multiple-choice-single-answer)
+- [Multiple choice with multiple answers](#multiple-choice-multiple-answers)
+- [Fill-in-the-blank](#fill-in-the-blank)
+- [Short answer](#short-answer)
 
 ## Multiple Choice (single answer)
 
@@ -109,7 +109,8 @@ Example:
     <correctFeedback>That's right! The next number can be determined...</correctFeedback>
     <incorrectFeedback>No worries. Math is hard!</incorrectFeedback>
   </fillInTheBlank>
-</page>```
+</page>
+```
 
 ## Short Answer
 
