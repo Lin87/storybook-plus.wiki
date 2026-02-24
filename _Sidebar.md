@@ -9,5 +9,5 @@
   - [Sections](The-sbplus.xml-File#sections)
   - [Page Types](Page-Types)
   - [Quiz](Quiz)
-  - [Additional Page Type Features](Page-Types#additional-Page-Type-Features)
+  - [Additional Page Type Features](Additional-Page-Type-Features)
 * [Appendix: Table of Contents](Appendix-Table-of-Contents)
