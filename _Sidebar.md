@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installation & Centralized Assets](Installation-&-Centralized-Assets)
-* [File Structure](File-Structure)
+* [Presentation File Structure](Presentation-File-Structure)
 * [User Interface](User-Interface)
 * [Manifest File (manifest.json)](Manifest-File-(manifest.json))
 * [Author Biography JSON File](Author-Biography-JSON-File)
