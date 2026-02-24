@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Installation & Centralized Assets](Installation-&-Centralized-Assets)
 * [User Interface](User-Interface)
 * [File Structure](File-Structure)
 * [Manifest File (manifest.json)](Manifest-File-(manifest.json))
