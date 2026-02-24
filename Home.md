@@ -6,7 +6,7 @@ Storybook Plus (Storybook+) is an open-source web application that enhances mult
 ### Table of Contents
 
 - [Installation & Centralized Assets](Installation-&-Centralized-Assets)
-- [File Structure](File-Structure)
+- [Presentation File Structure](Presentation-File-Structure)
 - [User Interface](User-Interface)
   - [Splash Screen](User-Interface#splash-screen)
   - [Presentation Screen](User-Interface#presentation-screen)
