@@ -8,6 +8,6 @@
   - [Setup](The-sbplus.xml-File#sections)
   - [Sections](The-sbplus.xml-File#sections)
   - [Page Types](Page-Types)
-  - [Page Type: Quiz](Page-Type:-Quiz)
+  - [Quiz](Quiz)
   - [Additional Page Type Features](Page-Types#additional-Page-Type-Features)
 * [Appendix: Table of Contents](Appendix-Table-of-Contents)
