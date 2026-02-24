@@ -68,3 +68,59 @@ Inside the centralized `sbplus-app` directory, configure the manifest as followe
 - `sbplus_splash_directory` - Path/URL to the folder where splash images are stored
 - `sbplus_author_directory` - Path/URL to the folder where author assets (images and JSON files) are stored.
 
+## Viewing Presentation with Centralized Setup
+
+With a centralized installation, you do **not** need to copy an `index.html` file into every Storybook+ presentation folder.
+
+Instead:
+
+- The **SBPLUS APP** runs from one central location.
+- Presentations can live anywhere (same server, different directory, or even another domain).
+- You load presentations dynamically using a URL query parameter.
+
+This makes deployments cleaner and much more flexible.
+
+### Using the `p` Query Parameter
+
+Storybook+ supports a URL query parameter called: **`p`**.
+
+The `p` parameter tells Storybook+ **where to find the presentation's `sbplus.xml` file**.
+
+In other words:
+
+> The centralized SBPLUS APP loads, then reads the `p` value to determine which presentation to display.
+
+### Basic Example (Absolute Path)
+
+If your centralized runtime is located at: `https://yourdomain.edu/storybook/sbplus-app/`, and And your presentation lives at: `https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`.
+
+You can launch it like this: `https://yourdomain.edu/storybook/?p=https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`.
+
+When the page loads:
+
+1. The centralized SBPLUS APP initializes.
+2. It reads the `p` parameter.
+3. It loads the specified `sbplus.xml`.
+4. The presentation renders.
+
+### Using `sbplus_default_content_directory` (Recommended)
+
+To avoid long absolute URLs, you can configure a base path in your centralized `manifest.json`:
+
+```json
+```json
+{
+  "sbplus_default_content_directory": "https://yourdomain.edu/"
+}
+```
+
+With this configuration, you only need to pass the relative path to the presentation.
+
+Example: `https://yourdomain.edu/storybook/sbplus-app/?p=presentation-01/assets/sbplus.xml`
+
+This approach:
+
+- Keeps URLs shorter
+- Reduces duplication
+- Makes migrations easier
+- Allows you to move all presentations by updating a single manifest value
