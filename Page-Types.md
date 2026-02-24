@@ -86,7 +86,7 @@ Example:
 </page>
 ```
 
-## Video Post Types
+## Video Page Types
 
 Video can be delivered via:
 
@@ -97,7 +97,7 @@ Video can be delivered via:
 
 All video page types support WebVTT captions, but how captions are provided varies by provider.
 
-## Post Type: `brightcove`
+## Page Type: `brightcove`
 
 - `src` is the Brightcove video ID
 - Captions must be uploaded to Brightcove; Storybook+ requests them automatically
@@ -108,7 +108,7 @@ All video page types support WebVTT captions, but how captions are provided vari
 </page>
 ```
 
-## Post Type: `kaltura`
+## Page Type: `kaltura`
 
 - `src` is the Kaltura entry ID
 - Captions must be uploaded to Kaltura; Storybook+ requests them automatically
