@@ -92,9 +92,17 @@ In other words:
 
 ### Basic Example (Absolute Path)
 
-If your centralized runtime is located at: `https://yourdomain.edu/storybook/sbplus-app/`, and And your presentation lives at: `https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`.
+If your centralized runtime is located at:
 
-You can launch it like this: `https://yourdomain.edu/storybook/?p=https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`.
+`https://yourdomain.edu/storybook/sbplus-app/`
+
+and your presentation lives at:
+
+`https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`
+
+You can launch it like this:
+
+`https://yourdomain.edu/storybook/sbplus-app/?p=https://yourdomain.edu/course123/presentation-01/assets/sbplus.xml`.
 
 When the page loads:
 
@@ -108,7 +116,6 @@ When the page loads:
 To avoid long absolute URLs, you can configure a base path in your centralized `manifest.json`:
 
 ```json
-```json
 {
   "sbplus_default_content_directory": "https://yourdomain.edu/"
 }
@@ -116,7 +123,9 @@ To avoid long absolute URLs, you can configure a base path in your centralized `
 
 With this configuration, you only need to pass the relative path to the presentation.
 
-Example: `https://yourdomain.edu/storybook/sbplus-app/?p=presentation-01/assets/sbplus.xml`
+Example:
+
+`https://yourdomain.edu/storybook/sbplus-app/?p=course123/presentation-01/assets/sbplus.xml`
 
 This approach:
 
@@ -124,3 +133,19 @@ This approach:
 - Reduces duplication
 - Makes migrations easier
 - Allows you to move all presentations by updating a single manifest value
+
+### URL Encoding (Important)
+
+The value passed to the `p` parameter must be URL encoded. URL encoding converts special characters into a format that can safely be transmitted in a URL. Browsers interpret certain characters (like `?` and `&`) as control symbols in URLs. If they appear inside your path without encoding, they can break the query string.
+
+To encode the `p` value, you can use any online URL encoder tool. Google search for "URL encoder."
+
+**Example of Encoded URL**
+
+Unencoded:
+
+`?p=https://yourdomain.edu/course123/presentation 01/assets/sbplus.xml`
+
+Correctly encoded:
+
+`?p=https%3A%2F%2Fyourdomain.edu%2Fcourse123%2Fpresentation%2001%2Fassets%2Fsbplus.xml`
